@@ -33,8 +33,7 @@ public final class DatabaseManager {
         }
     }
 
-    private DatabaseManager() {
-    }
+    private DatabaseManager() {}
 
     public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(url, username, password);

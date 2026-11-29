@@ -27,11 +27,7 @@ public class KantoDex {
 
             TabPane tabPane = new TabPane();
             tabPane.setTabClosingPolicy(TabPane.TabClosingPolicy.UNAVAILABLE);
-            tabPane.getTabs().addAll(
-                new PokedexTab(),
-                new TeamBuilderTab(),
-                new QueriesTab()
-            );
+            tabPane.getTabs().addAll(new PokedexTab(), new TeamBuilderTab(), new QueriesTab());
 
             Rectangle2D screenBounds = Screen.getPrimary().getVisualBounds();
             Scene scene = new Scene(tabPane, screenBounds.getWidth() * 0.80, screenBounds.getHeight() * 0.80);

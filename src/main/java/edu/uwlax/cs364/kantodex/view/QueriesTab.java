@@ -45,9 +45,10 @@ public class QueriesTab extends Tab {
         setContent(layout);
     }
 
-    private void loadSelectedQuery(Map<String, String> queries,
-                                   ComboBox<String> querySelector,
-                                   TableView<ObservableList<String>> resultsTable) {
+    private void loadSelectedQuery(
+            Map<String, String> queries,
+            ComboBox<String> querySelector,
+            TableView<ObservableList<String>> resultsTable) {
         String selected = querySelector.getValue();
         if (selected != null) {
             QueryRunner.runSqlFileIntoTable(queries.get(selected), resultsTable);

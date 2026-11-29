@@ -25,10 +25,10 @@ public final class QueryRunner {
         return Double.compare(Double.parseDouble(a), Double.parseDouble(b));
     };
 
-    private QueryRunner() {
-    }
+    private QueryRunner() {}
 
-    public static void runSqlFileIntoTable(String resourcePath, TableView<ObservableList<String>> tableView, Object... params) {
+    public static void runSqlFileIntoTable(
+            String resourcePath, TableView<ObservableList<String>> tableView, Object... params) {
         try (InputStream is = QueryRunner.class.getResourceAsStream(resourcePath)) {
             if (is == null) {
                 System.err.println("SQL file not found: " + resourcePath);
@@ -46,7 +46,7 @@ public final class QueryRunner {
         tableView.getItems().clear();
 
         try (Connection conn = DatabaseManager.getConnection();
-             PreparedStatement stmt = conn.prepareStatement(sql)) {
+                PreparedStatement stmt = conn.prepareStatement(sql)) {
 
             for (int i = 0; i < params.length; i++) {
                 stmt.setObject(i + 1, params[i]);
@@ -60,7 +60,8 @@ public final class QueryRunner {
                     final int colIndex = i - 1;
                     int sqlType = meta.getColumnType(i);
                     TableColumn<ObservableList<String>, String> col = new TableColumn<>(meta.getColumnLabel(i));
-                    col.setCellValueFactory(data -> new SimpleStringProperty(data.getValue().get(colIndex)));
+                    col.setCellValueFactory(
+                            data -> new SimpleStringProperty(data.getValue().get(colIndex)));
 
                     if (isNumericType(sqlType)) {
                         col.setComparator(NUMERIC_COMPARATOR);
@@ -85,9 +86,10 @@ public final class QueryRunner {
     }
 
     private static boolean isNumericType(int sqlType) {
-        return sqlType == Types.INTEGER || sqlType == Types.BIGINT
-            || sqlType == Types.DECIMAL
-            || sqlType == Types.DOUBLE
-            || sqlType == Types.FLOAT;
+        return sqlType == Types.INTEGER
+                || sqlType == Types.BIGINT
+                || sqlType == Types.DECIMAL
+                || sqlType == Types.DOUBLE
+                || sqlType == Types.FLOAT;
     }
 }
