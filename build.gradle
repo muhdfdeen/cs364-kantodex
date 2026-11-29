@@ -63,10 +63,4 @@ spotless {
 		palantirJavaFormat()
 		formatAnnotations()
 	}
-
-	sql {
-		target 'src/main/resources/**/*.sql'
-		targetExclude 'src/main/resources/seed.sql'
-		dbeaver()
-	}
 }
