@@ -36,6 +36,12 @@ public class QueriesTab extends Tab {
         querySelector.getSelectionModel().selectFirst();
         loadSelectedQuery(queries, querySelector, resultsTable);
 
+        setOnSelectionChanged(event -> {
+            if (isSelected()) {
+                loadSelectedQuery(queries, querySelector, resultsTable);
+            }
+        });
+
         VBox topBar = new VBox(10, querySelector);
         topBar.setPadding(new Insets(10));
 
