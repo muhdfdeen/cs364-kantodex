@@ -11,5 +11,4 @@ SELECT p.pokedex_num,
 FROM pokemon p
 LEFT OUTER JOIN team_member tm ON p.pokedex_num = tm.pokedex_num
 WHERE tm.member_id IS NULL
-ORDER BY p.pokedex_num ASC
-LIMIT 10 OFFSET 0;
+ORDER BY p.pokedex_num ASC;

@@ -13,6 +13,7 @@ WHERE pt.slot = 1
       SELECT pt2.type_id
       FROM pokemon_types pt2
       JOIN pokemon p2 ON pt2.pokedex_num = p2.pokedex_num
+      WHERE pt2.slot = 1
       GROUP BY pt2.type_id
       HAVING AVG(p2.weight_kg) > 60
   )
