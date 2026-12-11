@@ -22,7 +22,7 @@ public class QueriesTab extends Tab {
         queries.put("1.2 Top 10 Fast Physical Attackers", "/queries/fast_attacker.sql");
         queries.put("1.3 Strongest Trainer Teams", "/queries/best_team.sql");
         queries.put("2.1 High-Defense Types (Avg > 75)", "/queries/defensive_types.sql");
-        queries.put("2.2 Full Team Roster (Team 1)", "/queries/full_roster.sql");
+        queries.put("2.2 Full Team Rosters", "/queries/full_roster.sql");
         queries.put("2.3 Unpicked Pokémon", "/queries/unpicked_pokemon.sql");
         queries.put("3.1 Above-Average Special Stat", "/queries/special_above_average.sql");
         queries.put("3.2 Heavyweight Primary Types", "/queries/heavyweight_type.sql");

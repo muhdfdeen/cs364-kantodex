@@ -1,5 +1,5 @@
 /*
-Displays a trainer's complete team roster with nicknames, species names, levels, and primary elemental types
+Displays all trainers' complete team rosters with nicknames, species names, levels, and primary elemental types
 */
 
 SELECT tt.team_name,
@@ -14,5 +14,5 @@ JOIN team_member tm ON tt.team_id = tm.team_id
 JOIN pokemon p ON tm.pokedex_num = p.pokedex_num
 JOIN pokemon_types pt ON p.pokedex_num = pt.pokedex_num
 JOIN type t ON pt.type_id = t.type_id
-WHERE pt.slot = 1 AND tt.team_id = 1
-ORDER BY tm.roster_slot ASC;
+WHERE pt.slot = 1
+ORDER BY tt.team_id ASC, tm.roster_slot ASC;
