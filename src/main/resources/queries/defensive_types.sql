@@ -1,5 +1,4 @@
-/* types whose member Pokemon have an average defense strictly greater than 75.
- */
+// types whose member Pokemon have an average defense strictly greater than 75.
 
 SELECT t.type_name,
     AVG(p.defense) AS avg_defense

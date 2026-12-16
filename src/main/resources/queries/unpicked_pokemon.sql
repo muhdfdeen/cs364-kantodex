@@ -1,6 +1,5 @@
-/*
-Finds all Gen 1 Pokémon that have never been added to any user team
-*/
+// Finds all Gen 1 Pokémon that have never been added to any user team
+
 SELECT p.pokedex_num,
        p.name,
        p.hp,
