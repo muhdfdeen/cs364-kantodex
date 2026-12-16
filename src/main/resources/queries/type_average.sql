@@ -1,5 +1,5 @@
-// average base stat total for each type. Grouped by primary type.
-
+/* average base stat total for each type. Grouped by primary type.
+ */
 SELECT t.type_name,
     AVG(p.hp + p.attack + p.defense + p.special + p.speed) AS avg_base_stat_total
 FROM pokemon p

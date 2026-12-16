@@ -1,5 +1,6 @@
-// Finds the top 10 fastest physical attackers with at least 80 Speed.
-
+/*
+Finds the top 10 fastest physical attackers with at least 80 Speed.
+ */
 SELECT pokedex_num, name, attack, speed
 FROM pokemon
 WHERE speed >= 80
