@@ -1,5 +1,5 @@
 /*
-Finds all Pokémon whose primary type belongs to the subset of elemental types with an average weight above 60 kg (Rock, Ice, Ground, and Dragon), sorted from heaviest to lightest.
+Finds all Pokémon whose primary type has an average weight above 60 kg, sorted heaviest to lightest.
 */
 SELECT p.pokedex_num,
        p.name,

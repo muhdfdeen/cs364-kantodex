@@ -1,7 +1,6 @@
 /*
-Displays all trainers' complete team rosters with nicknames, species names, levels, and primary elemental types
+Displays all trainers' complete team rosters with nicknames, species names, levels, and primary types.
 */
-
 SELECT tt.team_name,
        tt.trainer_name,
        tm.roster_slot,

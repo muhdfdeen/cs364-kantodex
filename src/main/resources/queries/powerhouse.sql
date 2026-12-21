@@ -1,5 +1,5 @@
 /*
-Combines top physical attackers (attack >= 110) and top special attackers (special >= 110) into a single unified ranking labeled by their offensive specialty.
+Combines top physical attackers (Attack >= 110) and top special attackers (Special >= 110) into a single unified ranking.
 */
 SELECT pokedex_num,
        name,

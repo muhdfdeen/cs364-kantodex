@@ -1,5 +1,6 @@
-/* types whose member Pokemon have an average defense strictly greater than 75.
- */
+/*
+Lists elemental types whose member Pokémon have an average Defense strictly greater than 75.
+*/
 SELECT t.type_name,
     AVG(p.defense) AS avg_defense
 FROM type t
