@@ -2,17 +2,21 @@
 
 CS 364 group project in collaboration with [@nkrishcs](https://github.com/nkrishcs) and [@henriquerovina](https://github.com/henriquerovina).
 
-## Database Setup
+## Running
 
-To be added.
+Ensure you have Java 21 configured, copy `src/main/resources/database.properties.example` to `src/main/resources/database.properties` with your credentials, and run:
 
-## Building
+```bash
+./gradlew run
+```
 
-To build the project from source, ensure you have a Java 21 environment configured.
+To build a standalone JAR instead:
 
 ```bash
 ./gradlew build
 ```
+
+Then run the JAR with:
 
 ```bash
 java -jar build/libs/cs364-kantodex.jar
